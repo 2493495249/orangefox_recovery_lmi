@@ -74,7 +74,7 @@ jobs:
 
       - name: Add OrangeFox features and version R12.0_3
         run: |
-          ./scripts/enable_features.sh fox/device/xiaomi/lmi/vendorsetup.sh
+          sh scripts/enable_features.sh fox/device/xiaomi/lmi/vendorsetup.sh
 
       - name: Build recovery image
         env:
